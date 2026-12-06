@@ -1,6 +1,6 @@
 /* Renal — a visual companion :: service worker
    Bump VERSION whenever you redeploy. The app will then offer "Update available". */
-const VERSION = 'v9';
+const VERSION = 'v14';
 
 const SHELL = 'renal-shell-' + VERSION;
 const FONTS = 'renal-fonts-v1';           // fonts rarely change; kept across versions
@@ -9,6 +9,7 @@ const KEEP = [SHELL, FONTS];
 const SHELL_URLS = [
   './',
   './index.html',
+  './libs.min.js',
   './manifest.webmanifest',
   './icon-192.png',
   './icon-512.png',
