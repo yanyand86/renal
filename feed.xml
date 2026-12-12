@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Renal: a visual companion</title>
+    <link>https://yanyand86.github.io/renal/</link>
+    <atom:link href="https://yanyand86.github.io/renal/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-gb</language>
+    <description>The chapters of Renal: a visual companion, read aloud, so you can listen on a walk or a commute. Kidney anatomy, the principles of dialysis, and how haemodialysis works when kidneys fail. For teaching, not a clinical protocol: always follow the current Trust guidance.</description>
+    <itunes:author>Renal: a visual companion</itunes:author>
+    <itunes:summary>The chapters of Renal: a visual companion, read aloud.</itunes:summary>
+    <itunes:image href="https://yanyand86.github.io/renal/cover.jpg"/>
+    <image>
+      <url>https://yanyand86.github.io/renal/cover.jpg</url>
+      <title>Renal: a visual companion</title>
+      <link>https://yanyand86.github.io/renal/</link>
+    </image>
+    <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>1. The kidney</title>
+      <itunes:title>The kidney</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 1 of Renal: a visual companion. Anatomy and the nephron. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch01.m4a" length="1297630" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch01</guid>
+      <pubDate>Fri, 11 Dec 2026 09:01:00 +0000</pubDate>
+      <itunes:duration>208</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2. What it does</title>
+      <itunes:title>What it does</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 2 of Renal: a visual companion. Seven jobs to remember: A WET BED. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch02.m4a" length="1764461" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch02</guid>
+      <pubDate>Fri, 11 Dec 2026 09:02:00 +0000</pubDate>
+      <itunes:duration>280</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>3. When it fails</title>
+      <itunes:title>When it fails</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 3 of Renal: a visual companion. eGFR, CKD stages and AEIOU. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch03.m4a" length="1158228" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch03</guid>
+      <pubDate>Fri, 11 Dec 2026 09:03:00 +0000</pubDate>
+      <itunes:duration>184</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>4. Dialysis basics</title>
+      <itunes:title>Dialysis basics</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 4 of Renal: a visual companion. Diffusion, UF and countercurrent. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch04.m4a" length="678351" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch04</guid>
+      <pubDate>Fri, 11 Dec 2026 09:04:00 +0000</pubDate>
+      <itunes:duration>109</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>5. The HD circuit</title>
+      <itunes:title>The HD circuit</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 5 of Renal: a visual companion. Blood out, cleaned and back. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch05.m4a" length="1556769" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch05</guid>
+      <pubDate>Fri, 11 Dec 2026 09:05:00 +0000</pubDate>
+      <itunes:duration>246</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>6. The machine</title>
+      <itunes:title>The machine</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 6 of Renal: a visual companion. Its parts, sensors and alarms. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch06.m4a" length="4107218" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch06</guid>
+      <pubDate>Fri, 11 Dec 2026 09:06:00 +0000</pubDate>
+      <itunes:duration>651</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>7. Water treatment</title>
+      <itunes:title>Water treatment</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 7 of Renal: a visual companion. From the tap to the dialysate. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch07.m4a" length="3225772" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch07</guid>
+      <pubDate>Fri, 11 Dec 2026 09:07:00 +0000</pubDate>
+      <itunes:duration>513</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>8. HD and HDF</title>
+      <itunes:title>HD and HDF</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 8 of Renal: a visual companion. Convection, dilution and the Trust guideline. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch08.m4a" length="8149406" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch08</guid>
+      <pubDate>Fri, 11 Dec 2026 09:08:00 +0000</pubDate>
+      <itunes:duration>1286</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>9. Vascular access</title>
+      <itunes:title>Vascular access</itunes:title>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 9 of Renal: a visual companion. Fistula, graft and line. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch09.m4a" length="2116691" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch09</guid>
+      <pubDate>Fri, 11 Dec 2026 09:09:00 +0000</pubDate>
+      <itunes:duration>334</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>10. Complications</title>
+      <itunes:title>Complications</itunes:title>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 10 of Renal: a visual companion. During dialysis, long-term, and a UF calculator. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch10.m4a" length="3261857" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch10</guid>
+      <pubDate>Fri, 11 Dec 2026 09:10:00 +0000</pubDate>
+      <itunes:duration>519</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11. Medications</title>
+      <itunes:title>Medications</itunes:title>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 11 of Renal: a visual companion. By the problem they solve. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch11.m4a" length="907361" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch11</guid>
+      <pubDate>Fri, 11 Dec 2026 09:11:00 +0000</pubDate>
+      <itunes:duration>145</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12. QA bloods &amp; urine</title>
+      <itunes:title>QA bloods &amp; urine</itunes:title>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Chapter 12 of Renal: a visual companion. Dose targets, sampling and KRU. To see the animations as you listen, open the chapter in the app and tap Listen.</description>
+      <enclosure url="https://yanyand86.github.io/renal/audio/v1/ch12.m4a" length="10654419" type="audio/x-m4a"/>
+      <guid isPermaLink="false">renal-narration-v1-ch12</guid>
+      <pubDate>Fri, 11 Dec 2026 09:12:00 +0000</pubDate>
+      <itunes:duration>1687</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
